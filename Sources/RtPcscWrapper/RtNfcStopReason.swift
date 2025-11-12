@@ -22,4 +22,6 @@ public enum RtNfcStopReason: UInt8, Sendable {
     case unsupportedDevice = 0x05
     /// Connection lost with current device
     case connectionLost = 0x06
+    /// System cannot start NFC session right now
+    case systemRejected = 0x07
 }
