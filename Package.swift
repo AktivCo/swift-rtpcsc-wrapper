@@ -16,7 +16,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "git@scm.aktivco.ru:rutoken/dev/ios-projects/swift-packages/binary-packages/rt-pcsc.git",
-                 revision: "3c6c9ced301aefe0614305aa9d7acd7cd06fff98"),
+                 revision: "8ce8fad89b66040e89f1bafed518c8704c096c2c"),
         .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins",
                  exact: "0.56.1")
     ],
