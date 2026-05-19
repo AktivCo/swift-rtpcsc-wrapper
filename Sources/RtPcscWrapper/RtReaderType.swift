@@ -9,8 +9,6 @@
 public enum RtReaderType: Sendable {
     /// Reader type is unkown
     case unknown
-    /// Reader type is Bluetooth
-    case bt
     /// Reader type is NFC
     case nfc
     /// Reader type is BCR
