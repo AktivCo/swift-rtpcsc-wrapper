@@ -15,7 +15,7 @@ let package = Package(
             targets: ["RtPcscWrapper"])
     ],
     dependencies: [
-        .package(url: "git@scm.aktivco.ru:rutoken/dev/ios-projects/swift-packages/binary-packages/rt-pcsc", revision: "f09a6924432111d6122fc3ae76a56b548fc45b7e"),
+        .package(url: "https://github.com/AktivCo/swift-rtpcsc-binary.git", exact: "6.0.0"),
         .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins",
                  exact: "0.56.1")
     ],
@@ -24,7 +24,7 @@ let package = Package(
             name: "RtPcscWrapper",
             dependencies: [
                 .product(name: "RtPcsc",
-                         package: "rt-pcsc")
+                         package: "swift-rtpcsc-binary")
             ],
             plugins: [
                  .plugin(name: "SwiftLintBuildToolPlugin", package: "SwiftLintPlugins")
